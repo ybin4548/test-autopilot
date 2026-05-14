@@ -2,4 +2,8 @@ function greet(name) {
   return `Hello, ${name}!`;
 }
 
-module.exports = { greet };
+function goodbye(name) {
+  return `Goodbye, ${name}!`;
+}
+
+module.exports = { greet, goodbye };
